@@ -8,6 +8,8 @@ StreamWage lets an employer fund a stablecoin payroll vault, mark a worker as ve
 
 This repository is a working local prototype with passing contract, unit, build, RPC, and Playwright readiness checks.
 
+Public repo: https://github.com/gabrielantonyxaviour/streamwage-celo
+
 Truth labels:
 
 - Contract tests are real and pass locally.

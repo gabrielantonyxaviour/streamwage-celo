@@ -25,3 +25,9 @@
 - Owned app URL: `http://127.0.0.1:5181/` local only.
 - Public app URL: pending.
 - Quality gate status: prototype; local proof passed, audit/formal polish/deploy/submission blocked.
+
+## 2026-06-22T22:49:38+07:00
+
+- Created and pushed the public GitHub repo: `https://github.com/gabrielantonyxaviour/streamwage-celo`.
+- Verified repo metadata with GitHub CLI: owner `gabrielantonyxaviour`, visibility `PUBLIC`, default branch `main`.
+- Removed stale imported demo/video/deck/prompt artifacts before publishing so the repo does not claim SatSalary, Mezo, deployed contract, or submitted-demo proof.

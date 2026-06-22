@@ -1,6 +1,6 @@
 # Submission Portal Plan
 
-Updated: 2026-06-22T22:42:08+07:00
+Updated: 2026-06-22T22:49:38+07:00
 
 ## Portal URL
 
@@ -19,7 +19,7 @@ Updated: 2026-06-22T22:42:08+07:00
 - Project name: StreamWage
 - Short description: MiniPay-friendly Celo stablecoin payroll streams for verified workers.
 - Long description: see `EXECUTION_PACKET.md`.
-- GitHub repo URL: pending until public repo push completes.
+- GitHub repo URL: https://github.com/gabrielantonyxaviour/streamwage-celo
 - Demo URL: pending.
 - Demo video URL: pending.
 - Contract/explorer links: pending.
@@ -34,5 +34,5 @@ Updated: 2026-06-22T22:42:08+07:00
 ## Blockers / Risks
 
 - The exact required council pointer `/Users/gabrielantonyxaviour/Documents/hackathons/celo-proof-of-ship/council/LATEST` is missing.
-- Submission is blocked until Talent/Karma login is available, a public repo exists, a deployed contract/explorer address exists, payout and Divvi profile fields are confirmed, and Gabriel authorizes final attestations.
+- Submission is blocked until Talent/Karma login is available, a deployed contract/explorer address exists, payout and Divvi profile fields are confirmed, and Gabriel authorizes final attestations.
 - If login, CAPTCHA, passkey, or password challenge appears, record the blocker and stop.

@@ -51,7 +51,7 @@ StreamWage turns payroll into a Celo stablecoin stream. Employers fund one vault
 - [x] RPC check passes or blocker recorded.
 - [x] Browser proof captured.
 - [x] Local visual QA captured at 375/768/1440.
-- [ ] Repo status verified and pushed.
+- [x] Repo status verified and pushed.
 - [x] Submission portal status verified as read-only/logged-out.
 - [x] `FEATURE_MATRIX.md`, `INTEGRATION_MATRIX.md`, `TRUTH_AUDIT.md`, and `QUALITY_GATE.md` updated.
-- [ ] `outputs/builder-report.md` written.
+- [x] `outputs/builder-report.md` written.

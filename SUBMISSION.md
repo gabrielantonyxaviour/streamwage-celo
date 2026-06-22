@@ -15,7 +15,7 @@ StreamWage is a payroll-streaming prototype for Celo. The contract model lets an
 
 ## Links
 
-- GitHub: pending public repo creation.
+- GitHub: https://github.com/gabrielantonyxaviour/streamwage-celo
 - Local app: `http://127.0.0.1:5181/` when dev server is running.
 - Demo URL: pending public deploy.
 - Contract address: pending Celo mainnet deploy.

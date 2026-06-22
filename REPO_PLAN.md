@@ -1,6 +1,6 @@
 # Repo Plan
 
-Updated: 2026-06-22T22:42:08+07:00
+Updated: 2026-06-22T22:49:38+07:00
 
 ## Intended Public Repo
 
@@ -21,13 +21,11 @@ Updated: 2026-06-22T22:42:08+07:00
 
 - `gh auth status` verified the active GitHub account as `gabrielantonyxaviour`.
 - Local Git author was corrected to `gabrielantonyxaviour <gabrielantony56@gmail.com>`.
-- Proposed public repo remains `gabrielantonyxaviour/streamwage-celo`.
-- Repo creation/push is the next reversible step after final local checks.
+- Public repo created and pushed: `https://github.com/gabrielantonyxaviour/streamwage-celo`.
+- `gh repo view gabrielantonyxaviour/streamwage-celo --json nameWithOwner,visibility,url,defaultBranchRef` confirmed `visibility: PUBLIC` and default branch `main`.
 
 ## Push / Deploy Steps
 
-1. Commit the verified execution workspace.
-2. Create `gabrielantonyxaviour/streamwage-celo` as a public repo with `gh repo create`.
-3. Push the local branch to `origin/main`.
-4. Re-open the public repo URL without authentication if possible.
-5. Deploy frontend to Cloudflare Pages if credentials and project setup are available; otherwise record blocker.
+1. Deploy frontend to Cloudflare Pages if credentials and project setup are available; otherwise record blocker.
+2. Deploy and verify `StreamWageVault` on Celo mainnet.
+3. Add the public repo, public demo URL, and contract address to Karma/Talent.
